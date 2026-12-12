@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Matrix CRM</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#0b1020;color:#eef3ff}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+    .nav{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;padding:18px 5vw;background:rgba(11,16,32,.86);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1)}.brand{font-weight:900;font-size:22px;letter-spacing:-.05em}.nav nav{display:flex;gap:22px;color:#9aa8c7}.nav button,.cta{border:0;border-radius:14px;background:#7c5cff;color:#fff;padding:13px 17px;font-weight:800}
+    .hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center;padding:64px 5vw 44px}.copy h1{font-size:clamp(42px,7vw,98px);line-height:.94;letter-spacing:-.075em;margin:0 0 18px}.copy p{max-width:620px;color:#b7c2dd;font-size:18px;line-height:1.62}.badges{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}.badges span{border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:8px 10px;color:#dce5ff;background:rgba(255,255,255,.05)}
+    .app{border:1px solid rgba(255,255,255,.12);border-radius:30px;background:#eef3ff;color:#0b1020;box-shadow:0 30px 110px rgba(0,0,0,.42);overflow:hidden}.app-top{display:flex;gap:8px;align-items:center;padding:16px;background:#dbe5fb}.dot{width:10px;height:10px;border-radius:50%;background:#ff5f57}.dot:nth-child(2){background:#ffbd2e}.dot:nth-child(3){background:#28c840}.app-body{display:grid;grid-template-columns:170px 1fr;min-height:430px}.app-side{padding:18px;background:#17213a;color:#fff;display:grid;align-content:start;gap:10px}.app-side span{border-radius:12px;padding:11px;color:#aebbe0}.app-side span:first-child{background:#7c5cff;color:#fff}.board{padding:18px;display:grid;gap:14px}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{border:0;border-radius:12px;background:#e1e8f7;padding:10px 12px;font-weight:800}.tabs button.active{background:#7c5cff;color:#fff}.pane{display:none;grid-template-columns:repeat(3,1fr);gap:12px}.pane.active{display:grid}.deal{border:1px solid #dce4f5;border-radius:18px;padding:14px;background:#fff}.deal b{display:block;margin-bottom:8px}.deal small{color:#66708a}
+    .features,.pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:22px 5vw}.features div,.price{border:1px solid rgba(255,255,255,.12);border-radius:24px;background:#151d33;padding:22px}.pricing{grid-template-columns:repeat(3,1fr);padding-bottom:60px}.price strong{display:block;font-size:34px;margin:12px 0}.price:nth-child(2){background:#eef3ff;color:#0b1020}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}.features,.pricing{grid-template-columns:1fr 1fr}.app-body{grid-template-columns:1fr}.app-side{display:none}.nav nav{display:none}}@media(max-width:560px){.hero{padding:38px 18px}.copy h1{font-size:42px}.features,.pricing{grid-template-columns:1fr;padding-inline:18px}.pane.active{grid-template-columns:1fr}.nav{grid-template-columns:1fr auto;padding:16px 18px}.nav button{padding:11px 13px}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="brand">Matrix CRM</div><nav><a>Модули</a><a>Интеграции</a><a>Тарифы</a></nav><button type="button">Демо</button></header>
+  <section class="hero">
+    <div class="copy"><h1>CRM для заявок и сделок</h1><p>Первый экран показывает интерфейс продукта: заявки, этапы, контроль действий и уведомления.</p><div class="badges"><span>воронка</span><span>уведомления</span><span>права</span><span>интеграции</span></div><button class="cta" type="button">Получить демо</button></div>
+    <div class="app">
+      <div class="app-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><b>crm.matrix/app</b></div>
+      <div class="app-body"><aside class="app-side"><span>Заявки</span><span>Сделки</span><span>Команда</span><span>Отчёты</span></aside><main class="board"><div class="tabs"><button class="active">Заявки</button><button>Сделки</button><button>Отчёты</button></div><section class="pane active"><article class="deal"><b>Новая заявка</b><small>сайт / 4 минуты</small></article><article class="deal"><b>Нужен звонок</b><small>bot / сегодня</small></article><article class="deal"><b>Смета</b><small>landing / завтра</small></article></section><section class="pane"><article class="deal"><b>Согласование</b><small>120 000 ₽</small></article><article class="deal"><b>Предоплата</b><small>ожидает</small></article><article class="deal"><b>Запуск</b><small>готово</small></article></section><section class="pane"><article class="deal"><b>Конверсия</b><small>18%</small></article><article class="deal"><b>Ответы</b><small>2.4 мин</small></article><article class="deal"><b>Просрочки</b><small>0</small></article></section></main></div>
+    </div>
+  </section>
+  <section class="features"><div><b>Лиды</b><p>заявки из сайта и бота</p></div><div><b>Роли</b><p>доступы для команды</p></div><div><b>Этапы</b><p>автоматическая смена карточек</p></div><div><b>Отчёты</b><p>выручка, конверсия и сроки</p></div></section>
+  <section class="pricing"><article class="price"><b>Start</b><strong>9k</strong><p>для маленькой команды</p></article><article class="price"><b>Team</b><strong>24k</strong><p>воронка, роли, интеграции</p></article><article class="price"><b>Custom</b><strong>по ТЗ</strong><p>сценарии под процесс</p></article></section>
+  <script>
+    document.addEventListener('contextmenu',e=>e.preventDefault());
+    document.addEventListener('selectstart',e=>e.preventDefault());
+    document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&['u','s','c','a','p'].includes(k))e.preventDefault();});
+    document.querySelectorAll('.tabs button').forEach((button,index)=>button.onclick=()=>{document.querySelectorAll('.tabs button,.pane').forEach(el=>el.classList.remove('active'));button.classList.add('active');document.querySelectorAll('.pane')[index].classList.add('active')});
+  </script>
+</body>
+</html>

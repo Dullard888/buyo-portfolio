@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Telegram- и MAX-боты: заявки, файлы, уведомления, автопостинг, автоматизация процессов.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Боты — Studio.dev</title>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="aurora a1"></div><div class="aurora a2"></div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Studio.dev">
+        <span class="logo">Б</span>
+        <span class="brand-text">Studio.dev<small>сайты · боты · автоматизация</small></span>
+      </a>
+      <nav class="links"><a href="index.html">Главная</a><a href="websites.html">Сайты</a><a href="bots.html">Боты</a><a href="cases.html">Кейсы</a><a href="skills.html">Навыки</a><a href="about.html">Обо мне</a><a href="contact.html">Контакты</a></nav>
+      <button class="btn ghost burger" type="button">Меню</button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container reveal"><div class="crumb"><a href="index.html">Главная</a> / Боты</div><h1>Боты для Telegram и MAX: заявки, файлы, меню, автопостинг и автоматизация процессов.</h1><p>Делаю ботов, которые принимают заявки, файлы и команды, ведут пользователя по шагам, отправляют уведомления, публикуют по расписанию и пишут логи. Отдельно продумываю ошибки, повторные нажатия и работу админа.</p></div></section>
+    <section class="section"><div class="container featured-bot reveal">
+      <div class="featured-copy">
+        <span class="bot-private">живой MAX-бот</span>
+        <h2>GlobalBot</h2>
+        <p>Живой MAX-бот для управления сообществом: антиспам, автопостинг, статистика и базовая модерация в одном сценарии. Можно открыть, посмотреть карточку и перейти к запуску.</p>
+        <div class="featured-actions">
+          
+          <span class="tag">антиспам</span>
+          <span class="tag">автопостинг</span>
+          <span class="tag">статистика</span>
+          <span class="tag">модерация</span>
+        </div>
+      </div>
+      <div class="featured-visual">
+        <div class="bot-emblem">
+          <img src="assets/globalbot-max.jpg" alt="GlobalBot — MAX-бот для антиспама, автопостинга и статистики">
+        </div>
+        <div class="bot-console">
+          <div><b>anti-spam</b><span>ссылки, стоп-слова, вложения, исключения</span></div>
+          <div><b>posting</b><span>текст, медиа, каналы, расписание</span></div>
+          <div><b>stats</b><span>события, действия, состояние сообщества</span></div>
+        </div>
+      </div>
+    </div></section>
+    <section class="section"><div class="container bot-cases">
+      <article class="bot-card reveal"><span class="bot-private">MAX</span><h3>Антиспам и модерация</h3><p>Рабочая логика для групп: настройки, доверенные пользователи, ссылки, стоп-слова, ночной режим, логи действий.</p><div class="mini-spec"><div><b>Задача</b><span>Снизить ручную модерацию и не ломать нормальное общение в чате.</span></div><div><b>Реализация</b><span>Проверка сообщений, исключения для админов, отдельные правила для ссылок, вложений и стоп-слов.</span></div><div><b>Важный момент</b><span>Фото и вложения нельзя удалять только потому, что внутри API есть техническая ссылка на файл.</span></div></div></article>
+      <article class="bot-card reveal"><span class="bot-private">MAX</span><h3>Автопостинг</h3><p>Подготовка публикаций по шагам: текст, медиа, выбор каналов, время отправки, список запланированных задач.</p><div class="mini-spec"><div><b>Задача</b><span>Сократить ручную публикацию и не терять посты в расписании.</span></div><div><b>Реализация</b><span>Состояния пользователя, календарь/время, хранение заданий и обработка повторных нажатий.</span></div><div><b>Проверка</b><span>Ошибки отправки, пустые медиа, неверное время и отмена запланированной публикации.</span></div></div></article>
+      <article class="bot-card reveal"><span class="bot-private">Telegram / MAX</span><h3>Приём файлов и заявок</h3><p>Пользователь отправляет файл или данные, бот передаёт всё в рабочий чат, админ отвечает обратно по конкретной заявке.</p><div class="mini-spec"><div><b>Задача</b><span>Собрать заявки, документы или чеки в одном месте и не потерять связь с отправителем.</span></div><div><b>Реализация</b><span>Пошаговый сбор данных, пересылка файла, карточка для админа, ответ пользователю.</span></div><div><b>Важный момент</b><span>Каждый файл, текст и ответ должны быть связаны с правильным пользователем.</span></div></div></article>
+      <article class="bot-card reveal"><span class="bot-private">интеграции</span><h3>Заявки и уведомления</h3><p>Форма, сайт, таблица или backend отправляют данные в Telegram/MAX, а заявка сразу появляется в рабочем чате.</p><div class="mini-spec"><div><b>Задача</b><span>Убрать ручной перенос данных из почты, таблиц и форм.</span></div><div><b>Реализация</b><span>Форма, валидация, отправка в мессенджер, технические поля, UTM, несколько получателей.</span></div><div><b>Проверка</b><span>Пустые поля, повторная отправка, неверный контакт и уведомления для нескольких админов.</span></div></div></article>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container"><span>© 2026 Studio.dev</span><span class="footer-links"><a href="privacy.html">Политика конфиденциальности</a><a href="contact.html">Обсудить проект</a></span></div></footer>
+  <div class="cookie" id="cookieBanner"><div><b>Файлы cookie</b><span>Сайт использует cookie для корректной работы интерфейса и формы заявки.</span></div><button class="btn red mini" type="button" id="acceptCookie">Понятно</button></div>
+  <script src="script.js"></script>
+</body></html>

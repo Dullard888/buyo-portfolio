@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <title>Vektor Law</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#090b0f;color:#f2efe8}button,input,textarea{font:inherit}button{cursor:pointer}
+    .top{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;background:rgba(9,11,15,.82);backdrop-filter:blur(14px);border-bottom:1px solid rgba(230,211,168,.14)}.top b{font-family:'Playfair Display';font-size:26px}.top nav{display:flex;gap:18px;color:#c8baa0}
+    .hero{min-height:100svh;display:grid;grid-template-columns:1fr 430px;gap:26px;align-items:end;padding:120px 5vw 42px;background:radial-gradient(circle at 80% 20%,rgba(202,167,94,.18),transparent 32%),#090b0f}.copy h1{font-family:'Playfair Display';font-size:clamp(50px,8vw,120px);line-height:.88;margin:0 0 22px}.copy p{max-width:720px;font-size:19px;line-height:1.65;color:#d8d0c0}.labels{display:flex;gap:8px;flex-wrap:wrap}.labels span{border:1px solid rgba(230,211,168,.22);border-radius:999px;padding:8px 10px;color:#ead8ad;background:rgba(230,211,168,.06)}
+    .case-card{border:1px solid rgba(230,211,168,.22);border-radius:30px;background:#f2efe8;color:#151515;padding:22px;box-shadow:0 28px 100px rgba(0,0,0,.45)}.case-card h2{font-family:'Playfair Display';font-size:32px;margin:0 0 14px}.field{display:grid;gap:7px;margin:12px 0}.field span{font-size:12px;font-weight:900;text-transform:uppercase;color:#8c7853}.field input,.field textarea{width:100%;border:1px solid #d9ceb8;border-radius:14px;background:#fff;padding:13px}.field textarea{min-height:94px;resize:vertical}.case-card button{width:100%;border:0;border-radius:16px;background:#151515;color:#fff;padding:15px;font-weight:900}
+    .practice{display:grid;grid-template-columns:320px 1fr;gap:24px;padding:54px 5vw;background:#11141b}.practice h2{font-family:'Playfair Display';font-size:48px;line-height:.96;margin:0}.risk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.risk{border:1px solid rgba(230,211,168,.16);border-radius:22px;padding:18px;background:rgba(255,255,255,.04)}.risk b{display:block;color:#ead8ad;margin-bottom:8px}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#c9a86a;color:#090b0f}.step{background:#e9dcc5;padding:24px;min-height:170px}.step strong{display:block;font-size:13px;margin-bottom:22px}
+    @media(max-width:860px){.hero,.practice{grid-template-columns:1fr}.risk-grid,.steps{grid-template-columns:1fr 1fr}.top nav{display:none}.hero{padding-top:96px}}@media(max-width:520px){.hero,.practice{padding-inline:18px}.copy h1{font-size:44px}.risk-grid,.steps{grid-template-columns:1fr}.top{padding:16px 18px}}
+  </style>
+</head>
+<body>
+  <header class="top"><b>Vektor Law</b><nav><span>Практика</span><span>Риски</span><span>Контакт</span></nav></header>
+  <section class="hero">
+    <div class="copy"><h1>Юридическая консультация для бизнеса</h1><p>Первый экран сразу спрашивает ситуацию, документы, срок и контакт для ответа.</p><div class="labels"><span>договоры</span><span>споры</span><span>сопровождение</span><span>переговоры</span></div></div>
+    <form class="case-card"><h2>Первичный запрос</h2><div class="field"><span>Имя</span><input placeholder="Как к вам обращаться"></div><div class="field"><span>Контакт</span><input placeholder="Телефон или мессенджер"></div><div class="field"><span>Суть вопроса</span><textarea placeholder="Коротко опишите ситуацию"></textarea></div><button type="button">Отправить на разбор</button></form>
+  </section>
+  <section class="practice"><h2>Что видно до консультации</h2><div class="risk-grid"><article class="risk"><b>Сроки</b><p>Когда нужно ответить, подать документ или остановить риск.</p></article><article class="risk"><b>Документы</b><p>Каких файлов не хватает для позиции.</p></article><article class="risk"><b>Маршрут</b><p>Переговоры, претензия, суд или сопровождение сделки.</p></article></div></section>
+  <section class="steps"><div class="step"><strong>01</strong><h3>Смотрю вводные</h3></div><div class="step"><strong>02</strong><h3>Проверяю риски</h3></div><div class="step"><strong>03</strong><h3>Готовлю позицию</h3></div><div class="step"><strong>04</strong><h3>Сопровождаю</h3></div></section>
+  <script>
+    document.addEventListener('contextmenu',e=>e.preventDefault());
+    document.addEventListener('selectstart',e=>e.preventDefault());
+    document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&['u','s','c','a','p'].includes(k))e.preventDefault();});
+  </script>
+</body>
+</html>

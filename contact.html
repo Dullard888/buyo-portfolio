@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Связаться по сайту, боту, форме заявки, автоматизации или доработке проекта.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Контакты — Studio.dev</title>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="aurora a1"></div><div class="aurora a2"></div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Studio.dev">
+        <span class="logo">Б</span>
+        <span class="brand-text">Studio.dev<small>сайты · боты · автоматизация</small></span>
+      </a>
+      <nav class="links"><a href="index.html">Главная</a><a href="websites.html">Сайты</a><a href="bots.html">Боты</a><a href="cases.html">Кейсы</a><a href="skills.html">Навыки</a><a href="about.html">Обо мне</a><a href="contact.html">Контакты</a></nav>
+      <button class="btn ghost burger" type="button">Меню</button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container reveal"><div class="crumb"><a href="index.html">Главная</a> / Контакты</div><h1>Опишите задачу — я скажу, как это лучше собрать.</h1><p>Можно написать коротко: нужен сайт, бот, форма, правки или связка нескольких частей. Главное — указать удобный способ связи.</p></div></section>
+<section class="section"><div class="container contact-layout"><div class="contact-direct reveal"></div><form class="form card reveal"><input class="input" name="name" placeholder="Имя" required>
+<div class="contact-tabs"><label><input type="radio" name="contact_type" value="telegram" checked><span>Telegram</span></label><label><input type="radio" name="contact_type" value="phone"><span>Телефон</span></label><label><input type="radio" name="contact_type" value="max"><span>MAX</span></label></div>
+<input class="input" id="contactField" name="contact" placeholder="Ваш @username в Telegram" required>
+<div class="type-picker"><label><input type="radio" name="type" value="site" checked><span>Сайт</span></label><label><input type="radio" name="type" value="bot"><span>Бот</span></label><label><input type="radio" name="type" value="fix"><span>Доработка</span></label><label><input type="radio" name="type" value="automation"><span>Автоматизация</span></label></div><textarea class="textarea" name="message" placeholder="Коротко опишите задачу" required></textarea>
+<label class="check-line"><input type="checkbox" required><span>Согласен на обработку персональных данных и принимаю <a href="privacy.html" target="_blank">политику конфиденциальности</a>.</span></label>
+<label class="check-line"><input type="checkbox" required><span>Согласен получить ответ по указанному контакту.</span></label>
+<button class="btn red" type="submit">Подготовить текст заявки</button><div class="form-result"></div></form></div></section>
+  </main>
+  <footer class="footer"><div class="container"><span>© 2026 Studio.dev</span><span class="footer-links"><a href="privacy.html">Политика конфиденциальности</a><a href="contact.html">Обсудить проект</a></span></div></footer>
+  <div class="cookie" id="cookieBanner"><div><b>Файлы cookie</b><span>Сайт использует cookie для корректной работы интерфейса и формы заявки.</span></div><button class="btn red mini" type="button" id="acceptCookie">Понятно</button></div>
+  <script src="script.js"></script>
+</body></html>

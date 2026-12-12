@@ -1,0 +1,17 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Playfair+Display:wght@600;800&family=Manrope:wght@400;600;800&family=JetBrains+Mono:wght@500;700&family=Unbounded:wght@500;800&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<title>CyberFit</title>
+<style>*{box-sizing:border-box}body{margin:0}a{text-decoration:none;color:inherit}img{max-width:100%;display:block}button,input,textarea{font:inherit}body{font-family:Unbounded,Inter,sans-serif;background:#05070d;color:#ecff5a;overflow-x:hidden}.top{position:fixed;inset:0 0 auto;z-index:4;display:flex;justify-content:space-between;padding:22px 28px;color:white}.top button{border:1px solid #ecff5a;background:transparent;color:#ecff5a;border-radius:999px;padding:12px 18px}.hero{min-height:100vh;display:flex;align-items:center;padding:100px 6vw;background:radial-gradient(circle at 80% 20%,#ecff5a44,transparent 30%),#05070d}.hero h1{font-size:clamp(54px,11vw,170px);line-height:.82;text-transform:uppercase;margin:0}.panel{margin-left:auto;width:min(420px,100%);background:#ecff5a;color:#05070d;border-radius:30px;padding:28px;transform:rotate(-2deg);animation:shake 5s ease-in-out infinite}.schedule{display:flex;gap:18px;padding:36px;overflow-x:auto}.slot{min-width:280px;border:1px solid #ecff5a;border-radius:24px;padding:24px;color:white}.slot:hover{background:#ecff5a;color:#05070d}@keyframes shake{50%{transform:rotate(2deg) translateY(-8px)}}@media(max-width:760px){.hero{display:block;padding-top:120px}.panel{margin-top:24px}.top nav{display:none}}
+ </style>
+</head><body><header class="top"><b>CYBERFIT</b><nav>силовые · интервалы · восстановление</nav><button>Записаться</button></header><section class="hero"><div><h1>Тренировки без мягкого режима</h1></div><aside class="panel"><h2>Сегодня</h2><p>19:00 — functional power</p><p>20:30 — boxing core</p><button>Забронировать место</button></aside></section><section class="schedule"><article class="slot"><b>ПН</b><h3>Lower Body</h3><p>ноги, корпус, выносливость</p></article><article class="slot"><b>СР</b><h3>Boxing</h3><p>темп и координация</p></article><article class="slot"><b>ПТ</b><h3>Power</h3><p>силовой круг</p></article><article class="slot"><b>ВС</b><h3>Recovery</h3><p>мобилити и растяжка</p></article></section>
+<script>
+// Защита демо: основной сайт открыт, но эти страницы не предназначены для прямого копирования.
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('selectstart',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&['u','s','c','a','p'].includes(k))e.preventDefault();});
+</script>
+<script>document.querySelectorAll('.slot').forEach(s=>s.onclick=()=>s.classList.toggle('on'))</script></body></html>

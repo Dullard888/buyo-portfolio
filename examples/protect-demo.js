@@ -1,0 +1,1 @@
+document.addEventListener('contextmenu',e=>e.preventDefault());document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&['u','s','c'].includes(k))e.preventDefault();if(k==='f12')e.preventDefault();});document.body?.classList.add('demo-protected');

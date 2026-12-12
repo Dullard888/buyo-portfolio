@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Кейсы по сайтам, ботам, доработкам и формам: задача, ход работы, результат.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Кейсы — Studio.dev</title>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="aurora a1"></div><div class="aurora a2"></div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Studio.dev">
+        <span class="logo">Б</span>
+        <span class="brand-text">Studio.dev<small>сайты · боты · автоматизация</small></span>
+      </a>
+      <nav class="links"><a href="index.html">Главная</a><a href="websites.html">Сайты</a><a href="bots.html">Боты</a><a href="cases.html">Кейсы</a><a href="skills.html">Навыки</a><a href="about.html">Обо мне</a><a href="contact.html">Контакты</a></nav>
+      <button class="btn ghost burger" type="button">Меню</button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container reveal"><div class="crumb"><a href="index.html">Главная</a> / Кейсы</div><h1>Кейсы: задача, ход работы и результат.</h1><p>Короткий формат: что требовалось, что было сделано, какие риски учтены и что можно проверить после сдачи.</p></div></section>
+    <section class="section"><div class="container interview-cases">
+      <article class="interview-case reveal"><div class="case-intro"><span class="case-kicker">Сайт под услугу</span><h2>Лендинг, который быстро объясняет предложение</h2><p>Нужно было собрать страницу без перегруза: услуга, доверие, форма заявки и аккуратный вид на телефоне.</p><div class="case-tags"><span>структура</span><span>HTML/CSS</span><span>адаптив</span><span>форма</span></div></div><div class="interview-timeline"><div class="time-row"><b>01</b><div><strong>Разбор задачи</strong><p>Собрал порядок блоков: первый экран, преимущества, детали услуги, заявка.</p></div></div><div class="time-row"><b>02</b><div><strong>Верстка и адаптив</strong><p>Сделал сетку, мобильные состояния, кнопки, расстояния между блоками и проверил страницу на узких экранах.</p></div></div><div class="time-row"><b>03</b><div><strong>Форма и проверка</strong><p>Добавил поля, валидацию, состояния ошибки/успеха и подготовил отправку данных в удобный канал связи.</p></div></div></div></article>
+      <article class="interview-case reveal"><div class="case-intro"><span class="case-kicker">Бот для процесса</span><h2>Пошаговый сценарий для пользователя</h2><p>Бот принимал действия по шагам, хранил состояние и передавал результат администратору.</p><div class="case-tags"><span>Telegram/MAX</span><span>Node.js</span><span>Python</span><span>логирование</span></div></div><div class="interview-timeline"><div class="time-row"><b>01</b><div><strong>Сценарий</strong><p>Описал путь пользователя: старт, выбор действия, ввод данных, файл, подтверждение, уведомление админа.</p></div></div><div class="time-row"><b>02</b><div><strong>Состояния и ошибки</strong><p>Заложил повторные нажатия, пустые сообщения, неверный формат, обрыв сценария и возврат к нужному шагу.</p></div></div><div class="time-row"><b>03</b><div><strong>Запуск</strong><p>Проверил ответы API, права, логи, падения polling/webhook и поведение при нестабильном соединении.</p></div></div></div></article>
+      <article class="interview-case reveal"><div class="case-intro"><span class="case-kicker">Доработка верстки</span><h2>Исправление нюансов готового сайта</h2><p>Сайт уже был, но в нём съезжали блоки, ломались расстояния и часть элементов выглядела неаккуратно.</p><div class="case-tags"><span>CSS</span><span>адаптив</span><span>JS</span><span>UI</span></div></div><div class="interview-timeline"><div class="time-row"><b>01</b><div><strong>Осмотр</strong><p>Прошёл страницы как пользователь: desktop, tablet, phone, hover-состояния, формы, меню, длинные заголовки.</p></div></div><div class="time-row"><b>02</b><div><strong>Точечные правки</strong><p>Исправил сетку, перепады отступов, размеры элементов, переносы, кликабельные зоны и состояния кнопок.</p></div></div><div class="time-row"><b>03</b><div><strong>Контроль</strong><p>Проверил, что правки не ломают соседние блоки и сайт остаётся аккуратным на разных ширинах.</p></div></div></div></article>
+      <article class="interview-case reveal"><div class="case-intro"><span class="case-kicker">Форма и уведомления</span><h2>Заявка с сайта сразу попадает в рабочий чат</h2><p>Пользователь оставляет данные на сайте, команда получает заявку в рабочем чате без проверки почты.</p><div class="case-tags"><span>форма</span><span>валидация</span><span>backend</span><span>Telegram/MAX</span></div></div><div class="interview-timeline"><div class="time-row"><b>01</b><div><strong>Поля</strong><p>Оставил имя, контакт, тип задачи и сообщение. Остальные поля убрал.</p></div></div><div class="time-row"><b>02</b><div><strong>Отправка</strong><p>Подготовил обработчик, сообщение для чата, защиту от пустых данных и ответ после отправки.</p></div></div><div class="time-row"><b>03</b><div><strong>Юридические элементы</strong><p>Добавил согласие на обработку персональных данных, ссылку на политику и уведомление о cookie.</p></div></div></div></article>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container"><span>© 2026 Studio.dev</span><span class="footer-links"><a href="privacy.html">Политика конфиденциальности</a><a href="contact.html">Обсудить проект</a></span></div></footer>
+  <div class="cookie" id="cookieBanner"><div><b>Файлы cookie</b><span>Сайт использует cookie для корректной работы интерфейса и формы заявки.</span></div><button class="btn red mini" type="button" id="acceptCookie">Понятно</button></div>
+  <script src="script.js"></script>
+</body></html>

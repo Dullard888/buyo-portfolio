@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+  <title>EduVista</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Manrope,Inter,Arial,sans-serif;background:#101827;color:#fff}button{font:inherit;cursor:pointer}
+    .layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:100svh}.main{padding:28px 5vw 42px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:42px}.top b{font-size:24px;letter-spacing:-.05em}.top nav{display:flex;gap:18px;color:#aeb8cf}.hero{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:end}.hero h1{font-size:clamp(44px,8vw,108px);line-height:.9;letter-spacing:-.075em;margin:0}.hero p{color:#c8d1e5;line-height:1.65;font-size:18px}.photo{min-height:440px;border-radius:34px;background:linear-gradient(180deg,rgba(16,24,39,.05),rgba(16,24,39,.6)),url('https://picsum.photos/seed/online-learning-students/900/800') center/cover;display:flex;align-items:flex-end;padding:18px}.photo-card{width:min(320px,100%);border-radius:24px;background:rgba(255,255,255,.9);color:#101827;padding:18px}.photo-card strong{font-size:34px}
+    .lessons{display:grid;gap:12px;margin-top:28px}.lesson{display:grid;grid-template-columns:72px 1fr auto;gap:16px;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:24px;background:#172234;padding:16px;transition:.25s}.lesson:hover,.lesson.open{background:#21314d;transform:translateX(6px)}.lesson b{display:grid;place-items:center;height:48px;border-radius:16px;background:#7c5cff}.lesson p{display:none;grid-column:2/-1;color:#c8d1e5;margin:0}.lesson.open p{display:block}.lesson button{border:0;border-radius:999px;background:#f4ff7a;color:#101827;padding:10px 13px;font-weight:900}
+    .panel{position:sticky;top:0;height:100svh;background:#f4ff7a;color:#101827;padding:28px;display:flex;flex-direction:column;justify-content:space-between}.panel h2{font-size:42px;letter-spacing:-.06em;margin:0}.progress{display:grid;gap:14px}.ring{width:170px;height:170px;border-radius:50%;background:conic-gradient(#101827 0 64%,rgba(16,24,39,.14) 64%);display:grid;place-items:center}.ring span{width:118px;height:118px;border-radius:50%;background:#f4ff7a;display:grid;place-items:center;font-size:34px;font-weight:900}.panel button{border:0;border-radius:18px;background:#101827;color:#fff;padding:16px;font-weight:900}
+    .tracks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.track{border-radius:22px;background:#eef3ff;color:#101827;padding:18px}.track:nth-child(2){background:#ffd6ea}.track:nth-child(3){background:#c6ffe0}
+    @media(max-width:920px){.layout{grid-template-columns:1fr}.panel{position:relative;height:auto;gap:28px}.hero,.tracks{grid-template-columns:1fr}.photo{min-height:340px}.top nav{display:none}}@media(max-width:560px){.main{padding:20px 18px}.hero h1{font-size:42px}.lesson{grid-template-columns:56px 1fr}.lesson button{grid-column:2}.lesson p{grid-column:1/-1}.panel{padding:22px 18px}.ring{width:140px;height:140px}.ring span{width:96px;height:96px}}
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <main class="main">
+      <header class="top"><b>EduVista</b><nav><span>Курсы</span><span>Наставники</span><span>Отзывы</span></nav></header>
+      <section class="hero"><div><h1>Платформа обучения EduVista</h1><p>На странице видны программа, практика, наставник, прогресс и заявка на обучение.</p></div><div class="photo"><div class="photo-card"><strong>12 недель</strong><p>проект, практика и проверка наставником</p></div></div></section>
+      <section class="lessons"><article class="lesson open"><b>01</b><div><h3>Основы</h3></div><button type="button">детали</button><p>Видео, короткий тест и первое домашнее задание.</p></article><article class="lesson"><b>02</b><div><h3>Практика</h3></div><button type="button">детали</button><p>Работа над проектом, обратная связь и разбор ошибок.</p></article><article class="lesson"><b>03</b><div><h3>Итог</h3></div><button type="button">детали</button><p>Сборка портфолио, сертификат и финальная защита.</p></article></section>
+      <section class="tracks"><div class="track"><b>Frontend</b><p>верстка и интерфейсы</p></div><div class="track"><b>Data</b><p>таблицы и отчёты</p></div><div class="track"><b>Product</b><p>исследование и запуск</p></div></section>
+    </main>
+    <aside class="panel"><div><h2>Старт потока</h2><p>Оставьте заявку, чтобы получить программу и расписание ближайшей группы.</p></div><div class="progress"><div class="ring"><span>64%</span></div><p>места в потоке уже заняты</p></div><button type="button">Начать обучение</button></aside>
+  </div>
+  <script>
+    document.addEventListener('contextmenu',e=>e.preventDefault());
+    document.addEventListener('selectstart',e=>e.preventDefault());
+    document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&['u','s','c','a','p'].includes(k))e.preventDefault();});
+    document.querySelectorAll('.lesson button').forEach(btn=>btn.onclick=()=>btn.closest('.lesson').classList.toggle('open'));
+  </script>
+</body>
+</html>

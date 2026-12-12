@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>Orbit Finance</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#eef3ff;color:#111b35}button,input{font:inherit}button{cursor:pointer}
+    .shell{display:grid;grid-template-columns:276px minmax(0,1fr);min-height:100svh}.side{position:sticky;top:0;height:100svh;padding:24px;background:#111b35;color:#fff;display:flex;flex-direction:column;gap:22px}.brand{font-size:24px;font-weight:900;letter-spacing:-.06em}.side nav{display:grid;gap:8px}.side a{padding:13px 14px;border-radius:16px;color:#b9c6e6}.side a.active{background:#315cff;color:#fff}.side .note{margin-top:auto;border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:16px;color:#dbe4ff;background:rgba(255,255,255,.06)}
+    .main{padding:24px;display:grid;gap:18px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px}.search{flex:1;max-width:440px;border:0;border-radius:16px;background:#fff;padding:14px 16px;box-shadow:0 14px 40px rgba(49,92,255,.08)}.top button,.primary{border:0;border-radius:16px;background:#315cff;color:white;padding:14px 18px;font-weight:800}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.tile{background:#fff;border:1px solid #dce4fb;border-radius:28px;padding:22px;box-shadow:0 18px 50px rgba(76,101,160,.12)}.big h1{font-size:clamp(40px,6vw,78px);line-height:.96;letter-spacing:-.07em;margin:0 0 14px}.big p{max-width:640px;color:#5c6885;line-height:1.6}.chart{height:250px;margin-top:22px;border-radius:22px;background:linear-gradient(180deg,#f8fbff,#e7efff);position:relative;overflow:hidden}.chart svg{position:absolute;inset:0;width:100%;height:100%}.chart path{fill:none;stroke:#315cff;stroke-width:10;stroke-linecap:round;filter:drop-shadow(0 12px 18px rgba(49,92,255,.25))}
+    .kpis{display:grid;gap:12px}.kpi{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}.kpi strong{font-size:34px;letter-spacing:-.05em}.kpi span{color:#65708c}.bar{height:8px;grid-column:1/-1;border-radius:999px;background:#e8edf9;overflow:hidden}.bar i{display:block;height:100%;background:#315cff;animation:grow 1.1s ease both}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.table{width:100%;border-collapse:collapse}.table th,.table td{text-align:left;padding:14px;border-bottom:1px solid #e5ebfa}.table th{color:#66728e;font-size:13px}.pill{display:inline-flex;border-radius:999px;padding:6px 10px;background:#eef3ff;color:#315cff;font-weight:800;font-size:12px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.product{border:1px solid #e1e7f6;border-radius:20px;padding:16px}.product b{display:block;margin-bottom:8px}
+    @keyframes grow{from{width:0}}@media(max-width:920px){.shell{display:block}.side{position:relative;height:auto;flex-direction:row;overflow:auto}.side .note{display:none}.hero,.grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.top{align-items:stretch;flex-direction:column}.search{max-width:none}}@media(max-width:520px){.main{padding:14px}.tile{border-radius:22px;padding:18px}.big h1{font-size:40px}.chart{height:190px}.side{padding:14px}}
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <aside class="side"><div class="brand">Orbit</div><nav><a class="active">Обзор</a><a>Заявки</a><a>Портфели</a><a>Риски</a><a>Отчёты</a></nav><div class="note">Состояние портфеля, риск и следующий шаг видны в одном экране.</div></aside>
+    <main class="main">
+      <header class="top"><input class="search" placeholder="Поиск по клиенту, заявке или продукту"><button type="button">Получить расчёт</button></header>
+      <section class="hero">
+        <article class="tile big"><h1>Данные читаются за один экран</h1><p>Кабинет для финансового сервиса: заявки, продуктовые карточки, риск-профиль и график без декоративного шума.</p><div class="chart"><svg viewBox="0 0 700 260" preserveAspectRatio="none"><path d="M30 205 C140 160 160 190 250 132 S420 112 470 74 610 72 670 38"/></svg></div></article>
+        <aside class="tile kpis"><div class="kpi"><span>Портфель</span><strong>+18.4%</strong><div class="bar"><i style="width:74%"></i></div></div><div class="kpi"><span>Заявки сегодня</span><strong>24</strong><div class="bar"><i style="width:48%"></i></div></div><div class="kpi"><span>Средний риск</span><strong>3.1</strong><div class="bar"><i style="width:31%"></i></div></div></aside>
+      </section>
+      <section class="grid">
+        <article class="tile"><h2>Новые обращения</h2><table class="table"><tr><th>Клиент</th><th>Продукт</th><th>Статус</th></tr><tr><td>Иванов</td><td>Кредит</td><td><span class="pill">расчёт</span></td></tr><tr><td>Nova LLC</td><td>Инвестиции</td><td><span class="pill">риск</span></td></tr><tr><td>Мария</td><td>Ипотека</td><td><span class="pill">звонок</span></td></tr></table></article>
+        <article class="tile"><h2>Продукты</h2><div class="cards"><div class="product"><b>Кредит</b><span>ставка, срок, платёж</span></div><div class="product"><b>Инвестиции</b><span>профиль риска</span></div><div class="product"><b>Отчёты</b><span>выгрузка и история</span></div></div></article>
+      </section>
+    </main>
+  </div>
+  <script>
+    document.addEventListener('contextmenu',e=>e.preventDefault());
+    document.addEventListener('selectstart',e=>e.preventDefault());
+    document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();if((e.ctrlKey||e.metaKey)&&['u','s','c','a','p'].includes(k))e.preventDefault();});
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+server.err
+server.out
+*.log
+.env*
+.idea/
+.vscode/
+.DS_Store
+!.env.example
+*.pem
+*.key
